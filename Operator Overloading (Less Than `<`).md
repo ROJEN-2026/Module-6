@@ -25,7 +25,24 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+```py
+class A:
+    def __init__(self, a):
+        self.a = a
+
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+ob1 = A(2)
+ob2 = A(3)
+print(ob1 < ob2)
+```
 
 ## Output
+<img width="400" height="180" alt="m6_p4_op_overload out" src="images/m6_p4_op_overload_out.png" />
 
 ## Result
+Successfully wrote a Python program demonstrating **operator overloading** for the **less than (`<`)** operator using a custom class.
